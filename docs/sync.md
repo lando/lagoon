@@ -1,12 +1,12 @@
 ---
-description: Learn how to sync databases, files, relationships and mounts between your local Lando site and your remote Platform.sh site.
+description: Learn how to sync databases, files, relationships and mounts between your local Lando site and your remote Lagoon site.
 ---
 
 # Syncing
 
 Lando also provides wrapper commands called `lando pull` and `lando push`.
 
-With `lando pull` you can import data and download files from your remote Platform.sh site. With `lando push` you can do the opposite, export data or upload files to your remote Platform.sh site.
+With `lando pull` you can import data and download files from your remote Lagoon site. With `lando push` you can do the opposite, export data or upload files to your remote Lagoon site.
 
 ## Pulling
 
