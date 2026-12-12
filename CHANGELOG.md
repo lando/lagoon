@@ -1,5 +1,7 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
+## v1.4.1 - [December 12, 2026](https://github.com/lando/lagoon/releases/tag/v1.4.1)
+
 * Fixed Docker builds that use a subdirectory by resolving relative build contexts from the project root
 * Fixed cross-service builds by removing `build.additional_contexts` from split Compose files while preserving `CLI_IMAGE` build arguments
 * Built local `service:` dependencies before starting or rebuilding services that use them
