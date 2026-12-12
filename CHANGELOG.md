@@ -1,13 +1,12 @@
 ## {{ UNRELEASED_VERSION }} - [{{ UNRELEASED_DATE }}]({{ UNRELEASED_LINK }})
 
-* Resolve relative Docker build contexts against the project root instead of forcing every build to use the root directory.
-* Build local service-context image dependencies before starting or rebuilding their consumers.
-* Strip `build.additional_contexts` from local service configuration so cross-service `service:` references do not fail in Lando's split Compose files; preserve `CLI_IMAGE` build arguments.
-* Route basic services to their container ports when Compose specifies a published host port.
-* Handle numeric short-syntax proxy ports, use each basic service's own port, and preserve the root-domain route for an explicitly selected basic primary service.
-* Add isolated regression coverage for build context resolution, additional-context stripping, and proxy route generation.
-* Refresh locked runtime and documentation dependencies, including Axios, js-yaml, and the documentation theme.
-* Promote the npm `latest` tag when a prerelease is promoted to stable, waiting for the package to be available to avoid a publication race.
+* Fixed Docker builds that use a subdirectory by resolving relative build contexts from the project root
+* Fixed cross-service builds by removing `build.additional_contexts` from split Compose files while preserving `CLI_IMAGE` build arguments
+* Built local `service:` dependencies before starting or rebuilding services that use them
+* Fixed proxy routes for basic services to use each service's own container port, including numeric ports and host-to-container mappings
+* Preserved the root domain when a basic service is selected as the primary service
+* Updated bundled [axios](https://www.npmjs.com/package/axios) from `1.7.9` to `1.12.1`, [form-data](https://www.npmjs.com/package/form-data) from `4.0.1` to `4.0.4` and [js-yaml](https://www.npmjs.com/package/js-yaml) from `4.1.0` to `4.1.1`
+* Changed the plugin license from GPL-3.0 to MIT
 
 ## v1.4.0 - [December 11, 2024](https://github.com/lando/lagoon/releases/tag/v1.4.0)
 
